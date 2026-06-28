@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+  <body style="margin:0;background:#0A0A12;color:#F5F3FB;font-family:Inter,Arial,sans-serif;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#0A0A12;padding:32px 12px;">
+      <tr><td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:560px;background:#15131F;border:1px solid #262136;border-radius:24px;overflow:hidden;">
+          <tr><td style="height:4px;background:linear-gradient(90deg,#29E6E0,#B14EFF,#FFB400);"></td></tr>
+          <tr><td style="padding:32px;">
+            <p style="margin:0 0 8px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#FFB400;">Conta ArcadeX</p>
+            <h1 style="margin:0;font-size:30px;line-height:1.1;color:#F5F3FB;">Confirme o novo e-mail</h1>
+            <p style="margin:18px 0 0;color:#B8B2D6;line-height:1.6;">Para proteger sua conta, confirme a alteração de e-mail pelo botão abaixo.</p>
+            <p style="margin:28px 0;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#29E6E0;color:#0A0A12;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 22px;">Confirmar e-mail</a></p>
+            <p style="margin:0;color:#8D87AC;font-size:13px;line-height:1.6;">Link direto:<br><span style="color:#29E6E0;word-break:break-all;">{{ .ConfirmationURL }}</span></p>
+            <p style="margin:24px 0 0;color:#8D87AC;font-size:12px;">Se você não pediu esta alteração, proteja sua conta e ignore este e-mail.</p>
+          </td></tr>
+        </table>
+      </td></tr>
+    </table>
+  </body>
+</html>
