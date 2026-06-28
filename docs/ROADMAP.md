@@ -124,7 +124,7 @@ Status: base de aplicação pronta; infraestrutura de deploy pendente.
 - variaveis de ambiente por ambiente;
 - logs e metricas;
 - monitoramento de erros;
-- pipeline de CI;
+- pipeline de CI com GitHub Actions;
 - backups e plano de rollback.
 - endpoint `/api/health`;
 - headers de segurança;

@@ -74,6 +74,7 @@ Ainda é recomendado adicionar testes E2E com Playwright para jogabilidade no na
 
 - [x] `GET /api/health` retorna estado básico sem credenciais.
 - [x] Ranking e overview usam cache/telemetria HTTP adequada.
+- [x] GitHub Actions executa testes, lint e build em pushes e pull requests.
 - [ ] Conectar logs server-side a Sentry, Axiom, Datadog ou equivalente.
 - [ ] Criar monitor externo para `/api/health`.
 - [ ] Definir retenção para `matches`, `security_events` e auditoria.
