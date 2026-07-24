@@ -8,6 +8,10 @@
 
 ArcadeX is a casual games web platform built with Next.js, React, TypeScript, and Tailwind CSS. The idea is to bring multiple simple games into a single experience with a game library, rankings, player profile, missions, achievements, cosmetic shop, and an administrative panel.
 
+[View live demo](https://arcadex-iota.vercel.app/) · [Source code](https://github.com/DevOPhost/arcadex)
+
+> Public demo: this deployment runs in visitor mode without Supabase configured. The games and local fallbacks are available, but real authentication, account synchronization, server rankings, administrative features, and server-side progression are not active. Visitor records and preferences stay in the browser, and no demo credentials are provided.
+
 The project now has a real backend foundation with Supabase, without exposing real keys in the repository. The frontend can still run in prototype mode without a `.env.local` file, but login, registration, sessions, protected routes, matches, progression, rankings, shop, missions, achievements, admin features, and an initial security layer are already connected to real integrations when Supabase is configured and the migrations are applied.
 
 ## About the project
@@ -288,6 +292,10 @@ This project is available under the [MIT License](./LICENSE).
 <a name="portugues"></a>
 
 ArcadeX é uma plataforma web de jogos casuais feita com Next.js, React, TypeScript e Tailwind CSS. A ideia é reunir vários jogos simples em uma experiência única, com biblioteca, ranking, perfil, missões, conquistas, loja cosmética e painel administrativo.
+
+[Ver demonstração](https://arcadex-iota.vercel.app/) · [Código-fonte](https://github.com/DevOPhost/arcadex)
+
+> Demonstração pública: este deploy funciona em modo visitante, sem Supabase configurado. Os jogos e fallbacks locais estão disponíveis, mas autenticação real, sincronização de conta, rankings do servidor, recursos administrativos e progressão server-side não estão ativos. Recordes e preferências do visitante ficam no navegador, e não há credenciais de demonstração.
 
 O projeto agora tem uma base real de backend com Supabase, sem chaves reais no repositório. O frontend continua funcionando em modo protótipo sem `.env.local`, mas login, cadastro, sessão, rotas protegidas, partidas, progressão, rankings, loja, missões, conquistas, admin e uma camada inicial de segurança já têm integração real quando o Supabase está configurado e as migrations foram aplicadas.
 
